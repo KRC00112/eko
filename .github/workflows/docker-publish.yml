@@ -1,0 +1,14 @@
+name: Docker Publish
+
+on:
+  push:
+    branches:
+      - experimenting-with-image-publishing
+
+
+jobs:
+    integrate-image-builds:
+      runs-on: ubuntu-latest
+      steps:
+        - name: checkout repository
+          uses: actions/checkout@v6
